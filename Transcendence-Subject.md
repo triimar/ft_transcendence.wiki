@@ -1,1 +1,3 @@
 [Transcendance.pdf](https://github.com/user-attachments/files/16479266/Transcendance.pdf)
+
+[Half-ass guide to CSS properties](https://anthonytsang.notion.site/A-guide-to-CSS-properties-1-7e61ff8adf374b6591d3dd1e4079ede2?pvs=4)
