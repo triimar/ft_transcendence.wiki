@@ -5,3 +5,5 @@
 Maybe useful? [example project](https://github.com/Scarletsang/pocimas_visuales_website)
 
 [File structure](https://medium.com/django-unleashed/django-project-structure-a-comprehensive-guide-4b2ddbf2b6b8)
+
+[multistage Dockerfile](https://gitlab.com/scaletsang/tsangheiyiu.com-v2/-/blob/master/Dockerfile?ref_type=heads)
