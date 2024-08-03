@@ -8,6 +8,11 @@ backend development, and that framework is Django.
 Your frontend development will utilize the Bootstrap toolkit.
 
 ***
+### _Minor module_: Use a database for the backend
+The designated database for all DB instances in your project is PostgreSQL.
+This choice guarantees data consistency and compatibility across all project components and may be a prerequisite for other modules, such as the backend Framework module.
+
+***
 
 ### **Major module**: Implementing a remote authentication.
 In this major module, the goal is to implement the following authentication system:
