@@ -1,2 +1,2 @@
 Start django project:
-'''django-admin startproject myproject'''
+django-admin startproject myproject
