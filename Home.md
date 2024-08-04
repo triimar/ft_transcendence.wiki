@@ -1,16 +1,16 @@
-## For WebSocket
+# WebSocket
 
-### ASGI
+## ASGI
 
 We need both HTTP connections and WebSocket connections. ASGI defines an architecture of how a server can be written to interact with normal HTTP and other connections that can have a longer lifespan, like WebSocket. HTTP connections are one-off, so their lifespan is between a request and a response. But in WebSocket, its lifespan lasts from when the connection is established, to when the connection disconnects.
 
 [What is ASGI?](https://asgi.readthedocs.io/en/latest/specs/main.html)
 
-### Channels
+## Channels
 
 Channels is an API that helps you write code that can handle data sent via connections that have longer lifespans, such as WebSocket.
 
-#### What is Consumers?
+### What is Consumers?
 
 In an HTTP connection, you use Views (they are just functions) to determine how you want to use the request to generate the response:
 
@@ -64,3 +64,35 @@ class ExampleConsumer(WebsocketConsumer):
 ```
 
 [Channels tutorial](https://channels.readthedocs.io/en/latest/tutorial/part_1.html)
+
+## WebSocket API in the frontend
+
+[MDN WebSocket Documentation](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
+
+A conventional HTTP connection can be sent by typing the URL in the browser, or calling `fetch` (usually because you need to send POST request) in javascript:
+
+```javascript
+const response = await fetch("https://example.org/post", {
+  method: "POST",
+  body: JSON.stringify({ username: "example" }),
+  headers: {},
+});
+```
+
+A WebSocket Connection can only be established through javascript:
+
+```javascript
+// Create WebSocket connection.
+const socket = new WebSocket("ws://localhost:8080");
+
+// When the socket connection is established, you can do things.
+// e.g. Send a string to the server
+socket.addEventListener("open", (event) => {
+  socket.send("Hello Server!");
+});
+
+// This is where you would handle the incoming WebSocket Message
+socket.addEventListener("message", (event) => {
+  console.log("Message from server ", event.data);
+});
+```
