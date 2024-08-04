@@ -1,5 +1,66 @@
-## For web socket
+## For WebSocket
 
-We need both HTTP connection and web socket connections. ASGI supposedly provide a common API in python to interact with both normal HTTP connection and web socket connections.
+### ASGI
+
+We need both HTTP connections and WebSocket connections. ASGI defines an architecture of how a server can be written to interact with normal HTTP and other connections that can have a longer lifespan, like WebSocket. HTTP connections are one-off, so their lifespan is between a request and a response. But in WebSocket, its lifespan lasts from when the connection is established, to when the connection disconnects.
 
 [What is ASGI?](https://asgi.readthedocs.io/en/latest/specs/main.html)
+
+### Channels
+
+Channels is an API that helps you write code that can handle data sent via connections that have longer lifespans, such as WebSocket.
+
+#### What is Consumers?
+
+In an HTTP connection, you use Views (they are just functions) to determine how you want to use the request to generate the response:
+
+```python
+# In urls.py
+urlpatterns = [
+    path('', views.example, name='exmaple_view')
+]
+# In views.py
+def example(request)
+    return render(request, 'example.html')
+```
+
+After a connection in WebSocket is established, the client and server can send data freely in WebSocket Frames. In the ASGI architecture, these WebSocket Frames are seen as Events. A Consumer is like View in HTTP request, but for connections that have longer lifespans like WebSocket. 
+
+```python
+# In urls.py
+websocket_uripatterns = [
+    re_path(r"ws/(?P<room_name>\w+)/$", consumers.ExampleConsumer.as_asgi()),
+]
+# In consumers.py
+from channels.generic.websocket import WebsocketConsumer
+
+class ExampleConsumer(WebsocketConsumer):
+    groups = ["broadcast"]
+
+    def connect(self):
+        # Called on connection.
+        # To accept the connection call:
+        self.accept()
+        # Or accept the connection and specify a chosen subprotocol.
+        # A list of subprotocols specified by the connecting client
+        # will be available in self.scope['subprotocols']
+        self.accept("subprotocol")
+        # To reject the connection, call:
+        self.close()
+
+    def receive(self, text_data=None, bytes_data=None):
+        # Called with either text_data or bytes_data for each frame
+        # You can call:
+        self.send(text_data="Hello world!")
+        # Or, to send a binary frame:
+        self.send(bytes_data="Hello world!")
+        # Want to force-close the connection? Call:
+        self.close()
+        # Or add a custom WebSocket error code!
+        self.close(code=4123)
+
+    def disconnect(self, close_code):
+        # Called when the socket closes
+```
+
+[Channels tutorial](https://channels.readthedocs.io/en/latest/tutorial/part_1.html)
