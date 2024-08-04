@@ -79,7 +79,7 @@ const response = await fetch("https://example.org/post", {
 });
 ```
 
-A WebSocket Connection can only be established through JavaScript. It is also quite interesting to see a different protocol other than the well-known `http://` used in the browser, namely 'ws://'
+A WebSocket Connection can only be established through JavaScript. It is also quite interesting to see a different protocol other than the well-known `http://` used in the browser, namely `ws://`
 
 ```javascript
 // Create WebSocket connection.
