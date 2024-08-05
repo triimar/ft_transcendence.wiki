@@ -31,7 +31,7 @@ Usable verbs:
 - refactor (used for renaming files, renaming variables across multiple files, changing code structure)
 - feature (only used at the start of a feature)
 - style (only used for styling, indentation, and variable name change in a single file)
-- test
+- test (used when you wrote some tests for your feature/function)
 - chore (used when all the above does not match the description)
 
 # How to use GitHub project?
