@@ -1,5 +1,7 @@
 # WebSocket
 
+We all have done web_serv here, and you will realize that you can do a lot of things on top of TCP, not only how the frames can be formatted differently, but also how a web server handles incoming connections. In particular, when to close the connection, and what is the subsequent effect? This question, my friend, has been given a lot of answers, including short polling, long polling, WebSocket and other ways. For starter, this would give you some insight: [](https://medium.com/techieahead/http-short-vs-long-polling-vs-websockets-vs-sse-8d9e962b2ba8)
+
 ## ASGI
 
 We need both HTTP connections and WebSocket connections. ASGI defines an architecture of how a server can be written to interact with normal HTTP and other connections that can have a longer lifespan, like WebSocket. HTTP connections are one-off, so their lifespan is between a request and a response. But in WebSocket, its lifespan lasts from when the connection is established, to when the connection disconnects.
