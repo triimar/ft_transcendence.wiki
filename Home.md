@@ -54,3 +54,8 @@ Please add here if you know how to debug in Python.
 Please add here if you know how to test in Python. I am pretty sure Python has some ways that allow you to write tests. It is important to include test code in the repository, so everyone knows what kind of case have you considered.
 
 # Coding style
+# Tools
+
+- A Terminal application that allows you to do more complicated git stuffs: [Lazygit](https://github.com/jesseduffield/lazygit)
+- Unix terminal for window users: [Clink](https://mridgers.github.io/clink/)
+- A tool that allows you to find files on windows really fast: [Everything](https://www.voidtools.com)
