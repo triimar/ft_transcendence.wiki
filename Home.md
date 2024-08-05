@@ -48,7 +48,7 @@ git push -u origin td/13
 # Useful Commands
 
 ```bash
-
+django-admin startproject myproject # to start Django project
 ```
 
 # Debugging
