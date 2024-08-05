@@ -19,6 +19,8 @@ Backend(chore): Websocket GameConsumer method send()
 Backend(test): Websocket GameConsumer able to receive message correctly
 ```
 
+If we realize we need more nouns, we can talk and add it here
+
 Usable nouns:
 - Frontend
 - Backend
