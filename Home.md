@@ -36,4 +36,12 @@ Usable verbs:
 
 # How to use GitHub project?
 
+# Debugging
+
+Please add here if you know how to debug in Python.
+
+# Testing
+
+Please add here if you know how to test in Python. I am pretty sure Python has some ways that allow you to write tests. It is important to include test code in the repository, so everyone knows what kind of case have you considered.
+
 # Coding style
