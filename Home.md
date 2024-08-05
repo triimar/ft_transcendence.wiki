@@ -36,6 +36,15 @@ Usable verbs:
 
 # How to use GitHub project?
 
+1. Make an issue in the Github project page, then you can see a number attached to the issue, e.g. #13
+2. Create a branch locally using the number of the issue and push it to the repository:
+```
+git checkout -b td/13
+git push -u origin td/13
+```
+3. On git push, you will see a link appearing on the terminal that allows you to make a merge request from the branch to the main branch. Click on it and create a merge request. On the right-hand side of the merge request page, you should link the merge request to the project on the `Projects` button, and the corresponding issue on the `development` button. Now your merge request will show in the Girhub Project page.
+4. Any commits you push to this branch will be visible in the merge request. People can write comments on the merge request page if they desire. Once you are ready to merge the branch, click on `Reviewer` to request other people to review your merge reuqest.
+
 # Debugging
 
 Please add here if you know how to debug in Python.
