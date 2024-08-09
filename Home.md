@@ -1,12 +1,3 @@
-# Website design
-
-When you design a good website, it is important to have a concept or a form, and every visual decision revolves around that one thing.
-
-- For example, you can make your website look like a book, but normally it has a high requirement of the images presented in the website. Because everything would be a play of fonts and images.
-- For example, you can use "a ball" as the form. You can make all the buttons have no borders, but for things you want the user to pay attention to, then those buttons would have a circular border. And they would resemble the ball in the pong game. In that way, users would feel that the game is an integrated part of the website.
-- For example, you can make your website look like pixel art. Avatars of the user are generated pixel avatars. The aviator is holding the bar to hit the ball, which is a square (because it is pixelated).
-- For example, if you realized you want to integrate the website with CLI, then why not make the website look like a terminal? Each frame of the game is just a string of ASCII characters. When the user goes to the website, they see a terminal, and it tells them what they can do, for example, login would look like ssh login.
-
 # Git commit format
 
 ```
