@@ -1,6 +1,8 @@
 # Website design
 
-## Step 0: Brain storm some concept
+This page is meant to give you insight about UI design 
+
+## Step 0: Brainstorm some concept
 
 When you design a good website, it is important to have a concept or a form, and every visual decision revolves around that one thing.
 
