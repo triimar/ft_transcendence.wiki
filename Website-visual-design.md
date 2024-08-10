@@ -9,6 +9,12 @@ When you design a good website, it is important to have a concept or a form, and
 - For example, you can make your website look like pixel art. The user's avatars are generated pixel avatars. The aviator is holding the bar to hit the ball, which is a square (because it is pixelated).
 - For example, if you realized you want to integrate the website with CLI, then why not make the website look like a terminal? Each frame of the game is just a string of ASCII characters. When the user goes to the website, they see a terminal, and it tells them what they can do, for example, login would look like SSH login.
 
+Being a programmer is beneficial at this stage because you can imagine how easy/hard to implement it. These are some factors that can increase/decrease development time:
+
+1. How many things can be static content (UI that does not need a server to send things to you) in the design? The less it needs to talk to the server to render something, the better. Even if it requires the server to send things to you, can you minimize the amount of times you need to request data?
+2. How many visually different elements are there in the design? Remember for each different thing, you need to specifically code it. And the more different things exist in the design, the more likely the user will get overwhelmed and lose track of the thing (in our case, the game) we want the player to pay attention to.
+3. Design should not depend on animation. Animation is good, but it's like the cherry on the cake, it only works if the UI can stand by itself. Also, design that relies on animation is a pain in the ass to code with, because the logic relies on the animation. We know that the game would have a lot of animation, but it's unavoidable. However, the rest of the UI design should not rely on animation.
+
 ## Step 2: List out important information that needs to be presented on each page
 
 1. Login page
