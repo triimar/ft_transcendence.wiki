@@ -2,7 +2,7 @@
 
 This page is meant to give you insight about UI design 
 
-## Step 0: Brainstorm some concept
+## Step 1: Brainstorm some concept
 
 When you design a good website, it is important to have a concept or a form, and every visual decision revolves around that one thing.
 
@@ -11,7 +11,7 @@ When you design a good website, it is important to have a concept or a form, and
 - For example, you can make your website look like pixel art. The user's avatars are generated pixel avatars. The aviator is holding the bar to hit the ball, which is a square (because it is pixelated).
 - For example, if you realized you want to integrate the website with CLI, then why not make the website look like a terminal? Each frame of the game is just a string of ASCII characters. When the user goes to the website, they see a terminal, and it tells them what they can do, for example, login would look like SSH login.
 
-## Step 1: List out important information that needs to be presented on each page
+## Step 2: List out important information that needs to be presented on each page
 
 1. Login page
     - username
@@ -55,11 +55,11 @@ When you design a good website, it is important to have a concept or a form, and
     - Player profile button
     - footer, including information about us
 
-## Step 2: Draft mockups of the webpage
+## Step 3: Draft mockups of the webpage
 
 Please see the mockups by clicking here: [Website design in Figma](https://www.figma.com/design/TmVu08yErXJYjm6s4eOevh/Transendence?node-id=0-1&t=X2pfiTxZDdxiw4Vo-1). Usually multiple versions of multiple ideas would be drawn out in these mockups. This allows one to feel that that is the thing we want to strive for.
 
-## Step 3: Details
+## Step 4: Details
 
 After different attempts in the last step, the following must be decided:
 
