@@ -1,5 +1,3 @@
-# WebSocket
-
 We all have done web_serv here, and you will realize that you can do a lot of things on top of TCP, not only how the frames can be formatted differently, but also how a web server handles incoming connections. In particular, when to close the connection, and what is the subsequent effect? This question, my friend, has been given a lot of answers, including long polling, WebSocket, and other ways. For starter, this would give you some insight: [HTTP short polling vs long polling vs WebSocket vs SSE](https://medium.com/techieahead/http-short-vs-long-polling-vs-websockets-vs-sse-8d9e962b2ba8)
 
 ## WebSocket on the backend using ASGI
