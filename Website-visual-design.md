@@ -1,6 +1,4 @@
-# Website design
-
-This page is meant to give you insight about UI design 
+This page is meant to give you insight into UI design 
 
 ## Step 1: Brainstorm some concept
 
