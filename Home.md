@@ -3,7 +3,7 @@
 - Websocket demo
 - List of functionalities to decide the message that web socket has to send
 - Finalize website design v1 in Figma
-- Create a pong game using canvas in frontend
+- Create a pong game using canvas API in frontend
 - Create the UI of the frontend
 
 # Git commit format
