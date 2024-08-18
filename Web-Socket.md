@@ -98,3 +98,6 @@ socket.addEventListener("message", (event) => {
   console.log("Message from server ", event.data);
 });
 ```
+
+## Extra links
+[Tutuorial: setting up websocket for simple chat](https://channels.readthedocs.io/en/stable/tutorial/part_1.html)
