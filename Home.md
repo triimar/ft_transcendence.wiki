@@ -68,6 +68,7 @@ Please add here if you know how to test in Python. I am pretty sure Python has s
 # Coding style
 # Tools
 
+- Packet analyzer for network troubleshooting that enables capturing network traffics: [Wireshark](https://www.wireshark.org/download.html)
 - A Terminal application that allows you to do more complicated git stuffs: [Lazygit](https://github.com/jesseduffield/lazygit)
 - Unix terminal for window users: [Clink](https://mridgers.github.io/clink/)
 - A tool that allows you to find files on windows really fast: [Everything](https://www.voidtools.com)
