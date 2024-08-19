@@ -8,6 +8,8 @@ This is very structured, but there is always a lag between the Modal (data) and 
 
 2. Get rid of the middleman and attach the data directly to different parts of the UI tree. The UI node owns the data, so on interaction, it knows where to change the data. It makes it easy to make interactive UI. In the Web world, the "web component" can help to leverage this design because it allows you to create your HTML element where you can add your data and methods to the element. But what if I need to store data that is not visible so you cannot attach it to any UI? Or do you need to store the data in a way that is easy to be queried? Well, you will have to store them separately and end up doing something like Modal View Controller. Then what is the point? Well, the point is you try to minimize the amount of data needed to live far away from the UI element that represents them. 
 
+--------------------------
+
 - Web components encapsulate methods that can run on that UI element and the CSS styling that applies only to that element. 
 [Styling inside Shadow DOM](https://jordanbrennan.hashnode.dev/8-ways-to-style-the-shadow-dom)
 - Utilize CSS variables to control overall UI settings, such as colors, size, etc.
