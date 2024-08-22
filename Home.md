@@ -56,6 +56,9 @@ git push -u origin td/13
 ```bash
 django-admin startproject myproject # to start Django project
 ```
+```bash
+pip freeze > requirements.txt
+```
 
 # Debugging
 
