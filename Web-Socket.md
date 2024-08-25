@@ -67,6 +67,8 @@ class ExampleConsumer(WebsocketConsumer):
 
 [Channels tutorial](https://channels.readthedocs.io/en/latest/tutorial/part_1.html)
 
+[Channels group](https://coffeebytes.dev/en/django-channels-channel-layers-groups-and-users/)
+
 ## WebSocket API on the frontend
 
 [MDN WebSocket Documentation](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
