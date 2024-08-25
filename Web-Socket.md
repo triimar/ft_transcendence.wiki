@@ -8,6 +8,8 @@ We need both HTTP connections and WebSocket connections. ASGI defines an archite
 
 [What is ASGI?](https://asgi.readthedocs.io/en/latest/specs/main.html)
 
+[ASGI scope and events](https://asgi.readthedocs.io/en/latest/specs/www.html)
+
 ## Channels
 
 Channels is an API that helps you write code that can handle data sent via connections that have longer lifespans, such as WebSocket.
