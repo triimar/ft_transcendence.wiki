@@ -2,10 +2,33 @@
 **`async def receive(self, text_data)`**
 # Lobby Page
 ## when the user lands on the lobby page
-```
+```python
 {"type": "init", "player_id": player_id} #get from frontend to indicate which client is related to this consumer
 {"type": "ack_init", "rooms": room_list} #sent to frontend to list all the rooms
+
+# Sample room data
+room_data = [
+    {
+        "room_id": "example_room_1",
+        "avatars": [
+            {"player_id": "example_player_id_1", "player_emoji": "233", "player_bg_color": "ff0000"},
+            {"player_id": "example_player_id_2", "player_emoji": "234", "player_bg_color": "ffff00"},
+            {"player_id": "example_player_id_3", "player_emoji": "235", "player_bg_color": "00ff00"}
+        ],
+        "max_player": 3
+    },
+    {
+        "room_id": "example_room_2",
+        "avatars": [
+            {"player_id": "example_player_id_4", "player_emoji": "236", "player_bg_color": "0000ff"},
+            {"player_id": "example_player_id_5", "player_emoji": "237", "player_bg_color": "ff00ff"},
+            {"player_id": "example_player_id_6", "player_emoji": "238", "player_bg_color": "00ffff"}
+        ],
+        "max_player": 5
+    }
+]
 ```
+
 ## when the user joins the room
 ```
 {"type": "join_room", "room_id": room_id} #to indicate the which room the client wants to join
