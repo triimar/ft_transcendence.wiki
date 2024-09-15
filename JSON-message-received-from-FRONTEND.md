@@ -2,6 +2,7 @@
 **`async def receive(self, text_data)`**
 # Lobby Page
 ## when the user lands on the lobby page
+
 ```{"type": "init", "player_id": player_id} #get from frontend to indicate which client is related to this consumer
 {"type": "ack_init", "rooms": room_list} #sent to frontend to list all the rooms```
 ## when the user joins the room
