@@ -7,8 +7,10 @@
 {"type": "ack_init", "rooms": room_list} #sent to frontend to list all the rooms
 ```
 ## when the user joins the room
-```{"type": "join_room", "room_id": room_id} #to indicate the which room the client wants to join
-{"type": "ack_join_room", "rooms": room_list}```
+```
+{"type": "join_room", "room_id": room_id} #to indicate the which room the client wants to join
+{"type": "ack_join_room", "rooms": room_list}
+```
 ## when the room owner 
 # Room Page
 # Game Page
