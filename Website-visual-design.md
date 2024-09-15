@@ -1,3 +1,8 @@
+Updated design (15 Sept 2024):
+
+<img width="1512" alt="main_page" src="https://github.com/user-attachments/assets/116cce94-a078-42c1-9645-8fe483d7deef">
+<img width="1512" alt="room_page" src="https://github.com/user-attachments/assets/9c6d9bfc-4a7a-4b7f-addc-b158bea0f273">
+
 This page is meant to give you insight into UI design 
 
 ## Step 1: Brainstorm some concept
