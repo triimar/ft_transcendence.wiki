@@ -44,3 +44,16 @@ room_data = [
 ## when the room owner 
 # Room Page
 # Game Page
+## Server event
+```
+{"type": "game_start", "player1_look": ["._.", "green"], "player2_look": ["0-0", blue]}
+{"type": "game_restart", "v": [3, 1]}
+{"type": "game_bounce", "cd": [9.1, 10], "v": [5, 2.1]}
+{"type": "game_score", "winner": "player1", "score": [4, 6]}
+{"type": "game_end", "winner": "player1"}
+```
+## Client event
+```
+{"type": "game_paddle_move", "paddle": "left", "y": 50}
+
+```
