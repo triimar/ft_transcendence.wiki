@@ -1,9 +1,10 @@
 **The JSON message is processed in the recieve function of Class Consumer**
-**`async def receive(self, text_data)`**
+**`async def receive(self, text_data)`**  
 **should use async redis `aioredis`**
 
 ```python
 #sample redis data
+#the data structure will be modified and more information would be added, especially for room page/game page. 
 #List[dict]
 room_data = [
     {
