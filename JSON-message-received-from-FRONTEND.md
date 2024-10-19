@@ -68,28 +68,16 @@ room_data = [
 ## when the user joins the room
 ```python
 {"type": "join_room", "room_id": room_id, "player_id": player_id} #to indicate who joins which room
-{"type": "ack_join_room", "room_data": room_list} #same as the previous, broadcast room_list to lobby group.
-```
-## when the room owner click ADD ROOM button
-```python
-{"type": "join_room", "room_id": room_id,  "owner_id": owner_id} #to indicate who creates which room
-# updata room_data
-{"type": "ack_join_room", "room_data": room_list} #same as the previous, broadcast room_list to lobby group.
-```
-# Room Page
-## when the room owner click ADD ROOM button
-```python
-{"type": "add_room", "room_id": room_id, "owner_id": owner_id} #to indicate who creates which room
-# add group {room_id}
-# updata room_data, default max_player equals to 2.
-{"type": "ack_add_room", "single_room_data": [room if room['room_id'] == {room_id} for room in room_data]} #send to the owner consumer.
+{"type": "b_join_room", "room_id": room_id, "avatar": avatar} #to indicate who joins which room, boardcast to lobby and room
+{"type": "ack_join_room", "single_room_data": joined_room} #same as the previous, broadcast room_list to lobby group.
 ```
 
-## when the player join the room
+## when the room owner click ADD ROOM button
 ```python
-{"type": "join_room", "room_id": room_id, "player_id": player_id} #to indicate who creates which room
+{"type": "add_room", "owner_id": owner_id} #to indicate who creates which room
 # updata room_data
-{"type": "ack_join_room", "single_room_data": [room if room['room_id'] == {room_id} for room in room_data]} #same as the previous, broadcast room_list to room group.
+{"type": "b_add_room", "room_id": room_id, "owner_avatar": owner_avater} #same as the previous, broadcast room_list to lobby group.
+{"type": "ack_add_room", "single_room_data": added_room}
 ```
 
 ## when room player click Prepare
@@ -100,6 +88,7 @@ room = room if room['room_id'] == {room_id} for room in room_data
 if (prepared_count == len(room["avatars"]))
     self.send()
 ```
+
 # Game Page
 ## Server event
 ```
